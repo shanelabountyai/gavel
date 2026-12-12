@@ -1,5 +1,9 @@
 # NEXT
 
+## 2026-12-12 (scheduled run): project write-up
+
+Docs only, branch `docs/writeup-2026-12-11` cut from `main` at `23ef195`; draft PR "docs: project write-up 2026-12-11". **Built:** `docs/BRIEF.md` (Gavel in Brief, opens with the At-a-glance block) and `docs/WRITEUP.md` (technical write-up), every claim cited to a file, decision or PR. **Decided:** D-104 (file names and format, since the countersign reference was not reachable; "week three" answered as designed-for, not measured; the private exec brief not opened, so not replaced). **Left open (not verified):** whether the live demo still has an open sale (the seeded sale ran out 2026-11-24); which commit production serves and whether `MIGRATE_URL` is set for PR #10's build-time migration; cost after D-65's baseline; the private exec brief's contents against this file. **Gate:** no markdown lint script exists; diff is four `.md` files; CI skips docs-only changes (`paths-ignore`), result recorded in the PR body. No code, config, fixture or README change. Shane merges (production repo).
+
 ## 2026-11-26: PR #2 (`overnight/2026-10-20-hardening`) brought up to main
 
 Tests and one guard; no feature, rule or fixture change. Gate on the merged tree: see the indented line. The 2026-10-20 line is history (36 lots then; main has since moved past task 2.3, D-45).
